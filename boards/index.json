@@ -154,6 +154,28 @@
    },
    "thumb": "thumb.jpg",
    "built": "2026-10-29"
+  },
+  {
+   "id": "xt3",
+   "name": "X-Terminator 3 (Sega Saturn)",
+   "brand": "",
+   "credit": "Photos : Ragefan · relevé du cuivre tiré des photos (automatique, à vérifier) · brochage du port cartouche : projet usbcart (andersm)",
+   "path": "xt3/build/",
+   "tool": "1.15.0",
+   "mode": "copper",
+   "public": true,
+   "version": "af636a54cba5",
+   "w": 2954,
+   "h": 3129,
+   "parts": 12,
+   "nets": 2233,
+   "reliability": {
+    "score": 78,
+    "traces": 100,
+    "pins": 56
+   },
+   "thumb": "thumb.jpg",
+   "built": "2026-12-04"
   }
  ]
 }

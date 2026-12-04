@@ -1,4 +1,4 @@
-PCB Net Tracer 1.14.0 (2026-10-29)
+PCB Net Tracer 1.15.0 (2026-12-04)
 ==================================
 
 FR — Touchez une pin sur l'image d'une carte double face : le net complet s'affiche sur les deux faces.
@@ -25,6 +25,7 @@ Crédits / Credits
   - Neo Geo MV4 (carte du dessus) — Schémas : Alpha Denshi / SNK (MULTI VIDEO SYSTEM SLOT4) · brochages : wiki NeoGeo Dev · scans : mvs-scans.com · liaisons transcrites à la main
   - Neo Geo MV4 (carte principale) — Schémas : Alpha Denshi / SNK (wiki NeoGeo Dev) · scans : mvs-scans.com · liaisons transcrites à la main
   - Neo Geo MV4F (carte du dessus) — Schémas : Alpha Denshi / SNK (NEO-SLOT4, NEO-MVH SLOT4F) · brochages : wiki NeoGeo Dev · scans : mvs-scans.com · liaisons transcrites à la main
+  - X-Terminator 3 (Sega Saturn) — Photos : Ragefan · relevé du cuivre tiré des photos (automatique, à vérifier) · brochage du port cartouche : projet usbcart (andersm)
   Polices / fonts : IBM Plex (SIL Open Font License 1.1, viewer/fonts/OFL.txt)
   Brochages et descriptions des signaux / pinouts and signal descriptions : neogeodev/SVGPinout et
   NeoGeo Development Wiki, fiches constructeurs / datasheets
